@@ -1,8 +1,11 @@
-> **This library has moved.** Development continues at
-> [primait/prima-datadog-rs](https://github.com/primait/prima-datadog-rs), and
-> new releases are published to Prima's `developer-platform-crates`
-> Artifactory registry. Please migrate from crates.io. See the
-> [migration announcement](https://prima.slack.com/archives/C010MP6FATE/p1796902356594489).
+# ⚠️ This library has moved
+
+**Development continues at [primait/prima-datadog-rs](https://github.com/primait/prima-datadog-rs).**
+New releases are published to Prima's internal `developer-platform-crates`
+Artifactory registry. Please migrate from crates.io.
+
+**[Follow the migration instructions](#migrating-to-artifactory)** |
+[Migration announcement](https://prima.slack.com/archives/C010MP6FATE/p1796902356594489)
 
 # Prima Datadog
 
